@@ -33,6 +33,11 @@ QPushButton:checked { background:#383447; color:ACCENT; font-weight:600; }
 QLineEdit,QSpinBox { background:#13141d; border:1px solid #383948; border-radius:10px; padding:11px; }
 QLineEdit:focus,QSpinBox:focus { border-color:ACCENT; }
 QSpinBox { font-size:22px; font-weight:600; }
+QSpinBox::up-button,
+QSpinBox::down-button {
+    width: 22px;
+    height: 18px;
+}
 QScrollArea, #rows { border:none; background:transparent; }
 QCheckBox::indicator { width:18px; height:18px; border:2px solid #74758a; border-radius:6px; }
 QCheckBox::indicator:hover { border-color:ACCENT; }
